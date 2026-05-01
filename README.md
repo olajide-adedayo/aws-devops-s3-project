@@ -30,6 +30,13 @@ Local Machine → AWS S3 Bucket → Static Website Hosting → Public URL
 ## 🌍 Live Website
 Hosted using AWS S3 static website hosting
 
+## 📸 Project Screenshots
+
+### AWS S3 Bucket
+![S3 Bucket](s3-bucket.png)
+
+### Live Website
+![Live Website](s3-website.png)
 ---
 
 ## 📈 Outcome
